@@ -6,6 +6,8 @@
 return [
     'name' => 'TRI ÂN',
     'tagline' => 'Cùng bạn chăm sóc đấng sinh thành',
+    // Đoạn giới thiệu ngắn dưới logo ở footer.
+    'footer_about' => 'TRI ÂN CARE là ứng dụng kết nối đồng hồ thông minh, giúp theo dõi sức khỏe và chia sẻ với người thân.',
 
     // Domain chính thức, KHÔNG có dấu / ở cuối. Ví dụ: 'https://triangroup.vn'.
     // Để trống khi chưa chốt: website vẫn chạy, chỉ không in canonical/og:url cố định.

@@ -4,7 +4,7 @@
     <div class="container footer-grid">
         <div class="footer-brand">
             <a class="logo logo-light" href="<?= e(url()) ?>" aria-label="<?= e(site('name')) ?> — Trang chủ"><?php require __DIR__ . '/parts/logo.php'; ?></a>
-            <p><?= e(site('tagline')) ?></p>
+            <p><?= e(site('footer_about')) ?></p>
         </div>
 <?php foreach (site('footer_nav') as $heading => $links): ?>
         <nav aria-label="<?= e($heading) ?>">
