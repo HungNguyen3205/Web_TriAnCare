@@ -22,9 +22,6 @@
                 <li><?= icon('phone') ?><a href="tel:<?= e(site('contact.hotline_tel')) ?>"><?= e(site('contact.hotline_display')) ?></a></li>
                 <li><?= icon('mail') ?><a href="mailto:<?= e(site('contact.email')) ?>"><?= e(site('contact.email')) ?></a></li>
                 <li><?= icon('globe') ?><a href="<?= e(site('contact.company_url')) ?>" rel="noopener" target="_blank">triangroup.vn</a></li>
-<?php if (site('contact.zalo_url')): ?>
-                <li><?= icon('message-circle') ?><a href="<?= e(site('contact.zalo_url')) ?>" rel="noopener" target="_blank">Zalo: <?= e(site('contact.zalo_display')) ?></a></li>
-<?php endif; ?>
 <?php if (site('contact.address')): ?>
                 <li><?= icon('map-pin') ?><span><?= e(site('contact.address')) ?></span></li>
 <?php endif; ?>
