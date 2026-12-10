@@ -9,7 +9,7 @@ return [
 
     // Domain chính thức, KHÔNG có dấu / ở cuối. Ví dụ: 'https://triangroup.vn'.
     // Để trống khi chưa chốt: website vẫn chạy, chỉ không in canonical/og:url cố định.
-    'site_url' => '',
+    'site_url' => 'https://triancare.danava.com.vn',
 
     // Chỉ điền khi tự động nhận diện thư mục con bị sai. Ví dụ: '/tri-an/'. Bình thường để trống.
     'base_path' => '',
