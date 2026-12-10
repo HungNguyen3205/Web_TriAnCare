@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Thêm dòng Sitemap với domain thật khi đã chốt, ví dụ:
+# Sitemap: https://ten-mien-cua-ban/sitemap.xml

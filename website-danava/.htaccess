@@ -1,0 +1,31 @@
+# DANAVA Care — website giới thiệu (Apache/LiteSpeed trên cPanel)
+Options -Indexes
+DirectoryIndex index.php index.html
+ErrorDocument 404 /404.php
+# Nếu đặt website trong thư mục con, sửa dòng trên thành: ErrorDocument 404 /ten-thu-muc/404.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Không phục vụ trực tiếp mã nguồn dùng chung
+    RewriteRule ^(includes|config|content)(/|$) - [F,L]
+    RewriteRule ^sitemap\.xml$ sitemap.php [L]
+</IfModule>
+
+<FilesMatch "^(README_CPANEL\.md|PAGES\.md|\.htaccess)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
